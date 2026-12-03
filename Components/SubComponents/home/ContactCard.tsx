@@ -53,6 +53,6 @@ export const PhoneCard = () => (
     title="Want to talk to us?"
     icon={<Phone className="w-5 h-5 mr-3 text-[#225e4d]" />}
   >
-    <a href="tel:+923124342317">+923124342317</a>
+    <a href="tel:+923124342317">+923174399609</a>
   </ContactCard>
 );
